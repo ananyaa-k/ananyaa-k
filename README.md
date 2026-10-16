@@ -1,33 +1,27 @@
-### Hi, I'm Ananya 👋
-Security engineering student building tools at the intersection of AppSec and AI.
+# Hi, I'm Ananya 👋
 
----
+**SOC & AI Security Engineer** · Hyderabad, India
 
-## What I've built
+I build tools where security operations meet AI: ML-based threat detection, LLM-assisted triage, and research on how AI systems get attacked.
 
-### 🔍 [BreachMap](https://github.com/ananyaa-k/BreachMap) — AI-Assisted Static Code Analysis
-Static analysis tool for PHP and Python codebases. Layers AI-assisted classification on top of static analysis output to map findings to OWASP Top 10 and generate remediation guidance. Built during my internship at the Telangana Cyber Security Bureau.
+- 🛡️ Information Security Associate Intern, **Telangana Cyber Security Bureau** (Jan–Mar 2026): triaged live events on Google SecOps & SentinelOne
+- 🏆 1st place (international), **Kaspersky SECUR'IT CUP Asia 2023**
+- 🎓 B.Tech CSE (Cyber Security), 2026 · Minor in AI & ML
+- 💼 Open to **SOC Analyst, Security Analyst and AI Security Engineer** roles
 
-`Python` `OWASP Top 10` `Static Analysis` `FastAPI` `React`
+## Featured projects
 
----
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [AI SOC Simulator](https://github.com/ananyaa-k/ai-soc-simulator) | LLM agent triages L1 alerts with RAG + deterministic guardrails | Python · FastAPI · ChromaDB · React |
+| [BreachMap](https://github.com/ananyaa-k/BreachMap) | AI-assisted secure code review, OWASP-mapped & CVSS-scored | Python · Semgrep · Bandit · LLM |
+| [Network Anomaly Detection](https://github.com/ananyaa-k/Network-Anomaly-Detection) | ML intrusion detection on CIC-IDS2017 with a scoring API | scikit-learn · PyTorch · FastAPI |
+| [AIVulnDB]([aivulndb.quest]) | Database of LLM & AI-agent vulnerabilities and their patches | Python · data pipelines |
 
-## Experience
-**Information Security Associate Intern** — Telangana Cyber Security Bureau (Jan–Mar 2026)
-Monitored and triaged live security events on government infrastructure using Google SecOps and SentinelOne.
+## Toolkit
 
----
+**Security:** SIEM (Google SecOps), SentinelOne EDR, MITRE ATT&CK, OWASP Top 10, Burp Suite, Nmap
+**AI/ML:** scikit-learn, PyTorch, LangChain, RAG, embeddings, LLM security
+**Dev:** Python, FastAPI, React, Docker, Git, Linux
 
-## Stack
-**Security** — SIEM · Incident Response · Vulnerability Assessment · OWASP Top 10
-**AI/ML** — LLM integration, prompt engineering, embeddings, LangChain, Hugging Face
-**Dev** — Python · FastAPI · React/TypeScript · Docker · Git · Linux
-
----
-
-## Where I'm at
-Looking for security engineering or AI/LLM security internship roles. Currently working on making these projects deployment-ready — CI, tests, real auth — not just demo-ready.
-
----
-
-📬 [anannyaa019@gmail.com](mailto:anannyaa019@gmail.com) · [LinkedIn](https://linkedin.com/in/ananyaa-k) · Hyderabad, India
+📫 anannyaa019@gmail.com · [LinkedIn](https://www.linkedin.com/in/ananyaa-k)
